@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="deformedbar">
+        <item>Choose an Option</item>
+        <item>8mm</item>
+        <item>9mm</item>
+        <item>10mm</item>
+        <item>12mm</item>
+        <item>16mm</item>
+    </string-array>
+</resources>

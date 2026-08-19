@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="bulb">
+        <item>Choose an Option</item>
+        <item>3w</item>
+        <item>5w</item>
+        <item>6w</item>
+        <item>7w</item>
+        <item>9w</item>
+        <item>13w</item>
+    </string-array>
+</resources>

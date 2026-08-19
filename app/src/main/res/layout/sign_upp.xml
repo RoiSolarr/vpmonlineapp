@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#E0F2E9"
+    android:padding="16dp"
+    tools:context=".SignUppActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="#E0F2E9">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:id="@+id/backbtn"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/baseline_arrow_back_24"
+                android:contentDescription="Back"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_marginEnd="16dp" />
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Sign Up"
+                android:textStyle="bold"
+                android:textSize="24sp"
+                android:textColor="@color/dark_green" />
+
+        </LinearLayout>
+        <ScrollView
+            android:id="@+id/mains"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true"
+            android:padding="16dp"
+            android:clipToPadding="false">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:padding="16dp"
+                android:descendantFocusability="beforeDescendants">
+
+                <EditText
+                    android:id="@+id/editTextFirstName"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:background="@drawable/rounded_edittext"
+                    android:hint="First Name"
+                    android:padding="12dp"
+                    android:layout_marginBottom="15dp" />
+
+                <!-- Last Name -->
+                <EditText
+                    android:id="@+id/editTextLastName"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:background="@drawable/rounded_edittext"
+                    android:hint="Last Name"
+                    android:padding="12dp"
+                    android:layout_marginBottom="15dp" />
+
+                <!-- Phone -->
+                <EditText
+                    android:id="@+id/editTextPhone"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:background="@drawable/rounded_edittext"
+                    android:hint="Phone Number"
+                    android:inputType="number"
+                    android:maxLength="11"
+                    android:digits="0123456789"
+                    android:importantForAutofill="no"
+                    android:autofillHints=""
+                    android:singleLine="true"
+                    android:padding="12dp"
+                    android:layout_marginBottom="15dp" />
+
+                <Button
+                    android:id="@+id/buttonSendOTP"
+                    android:layout_width="150dp"
+                    android:layout_height="48dp"
+                    android:text="Send OTP"
+                    android:textColor="@android:color/white"
+                    android:backgroundTint="@color/dark_green"
+                    android:layout_marginBottom="15dp"/>
+
+                <TextView
+                    android:id="@+id/textTimer"
+                    android:layout_width="50dp"
+                    android:layout_height="48dp"
+                    android:text=""
+                    android:textAlignment="center"
+                    android:textColor="@color/dark_green"
+                    android:textSize="14sp"
+                    android:layout_marginBottom="10dp" />
+
+                <EditText
+                    android:id="@+id/editTextOtp"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:hint="Enter OTP"
+                    android:background="@drawable/rounded_edittext"
+                    android:padding="12dp"
+                    android:layout_marginBottom="15dp" />
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp">
+
+                    <EditText
+                        android:id="@+id/editTextEmail"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:background="@drawable/rounded_edittext"
+                        android:hint="Email"
+                        android:inputType="textEmailAddress"
+                        android:paddingEnd="100dp"
+                        android:paddingStart="12dp"
+                        android:paddingTop="12dp"
+                        android:paddingBottom="12dp"
+                        android:layout_marginBottom="20dp"/>
+
+                </FrameLayout>
+
+                <EditText
+                    android:id="@+id/editTextPasswords"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:hint="Password"
+                    android:drawableRight="@drawable/ic_visibility_off"
+                    android:layout_marginBottom="15dp"
+                    android:background="@drawable/rounded_edittext"
+                    android:inputType="textPassword"
+                    android:padding="12dp" />
+
+                <TextView
+                    android:id="@+id/tvPasswordHints"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textSize="10sp"
+                    android:textColor="#666666"
+                    android:lineSpacingExtra="2dp"
+                    android:layout_marginBottom="15dp"
+                    android:fontFamily="sans-serif-medium" />
+
+                <EditText
+                    android:id="@+id/editTextConfirmPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:hint="Confirm Password"
+                    android:drawableRight="@drawable/ic_visibility_off"
+                    android:layout_marginBottom="15dp"
+                    android:background="@drawable/rounded_edittext"
+                    android:inputType="textPassword"
+                    android:padding="12dp" />
+
+                <TextView
+                    android:id="@+id/tvPasswordMatch"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textSize="12sp"
+                    android:textColor="#666666"
+                    android:lineSpacingExtra="2dp"
+                    android:layout_marginBottom="15dp"
+                    android:fontFamily="sans-serif-medium" />
+
+                <TextView
+                    android:id="@+id/textViewEmailNote"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="After signing up, a verification link will be sent to your email. Please check your inbox or spam folder."
+                    android:textColor="@color/dark_green"
+                    android:textSize="14sp"
+                    android:textAlignment="center"
+                    android:layout_marginBottom="8dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginBottom="12dp">
+
+                    <TextView
+                        android:id="@+id/textViewTermsDropdown"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Tap to read full Terms and Conditions"
+                        android:textAlignment="center"
+                        android:layout_marginTop="20dp"
+                        android:textColor="@color/dark_green"
+                        android:textSize="14sp"
+                        android:background="?attr/selectableItemBackground"
+                        android:padding="8dp"/>
+
+                    <LinearLayout
+                        android:id="@+id/layoutTermsFull"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:visibility="gone"
+                        android:background="#f0f0f0"
+                        android:padding="8dp">
+
+                        <ScrollView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent">
+
+                            <TextView
+                                android:id="@+id/textViewTermsFull"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:textColor="@android:color/black"
+                                android:textSize="14sp"/>
+                        </ScrollView>
+
+                        <CheckBox
+                            android:id="@+id/checkBoxAgreeInside"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="I agree to the Terms and Conditions"
+                            android:textColor="@android:color/black"
+                            android:layout_marginTop="8dp"/>
+
+                    </LinearLayout>
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/buttonSignUp"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:backgroundTint="@color/dark_green"
+                    android:text="Sign Up"
+                    android:textColor="@android:color/white"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+        </ScrollView>
+
+    </LinearLayout>
+
+</RelativeLayout>

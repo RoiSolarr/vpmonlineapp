@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="gipipe">
+        <item>Choose an Option</item>
+        <item>1/2 S40</item>
+        <item>1/2 S20</item>
+        <item>3/4 S40</item>
+        <item>3/4 S20</item>
+        <item>1 S40</item>
+        <item>1 S20</item>
+        <item>1-1/2 s40</item>
+        <item>1-1/2 s20</item>
+        <item>1-1/4 S40</item>
+        <item>1-1/4 S20</item>
+        <item>1-1/2 S40</item>
+        <item>1-1/2 S20</item>
+        <item>2 S40</item>
+        <item>2 S20</item>
+        <item>3 S40</item>
+        <item>3 S20</item>
+    </string-array>
+</resources>

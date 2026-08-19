@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="cocolumber">
+        <item>Choose an Option</item>
+        <item>2 X 2 X 8</item>
+        <item>2 X 2 X 10</item>
+        <item>2 X 3 X 12</item>
+    </string-array>
+</resources>

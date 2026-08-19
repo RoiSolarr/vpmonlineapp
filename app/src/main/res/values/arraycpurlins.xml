@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="cpurlins">
+        <item>Choose an Option</item>
+        <item>2 X 3 X 3/2</item>
+        <item>2 X 4 X 3/2</item>
+        <item>2 X 6 X 3/2</item>
+    </string-array>
+</resources>

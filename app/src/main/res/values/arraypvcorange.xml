@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="pvcorange">
+        <item>Choose an Option</item>
+        <item>1/2</item>
+        <item>3/4</item>
+        <item>1</item>
+        <item>1 1/4</item>
+        <item>1 1/2</item>
+        <item>2 S1000</item>
+        <item>2 S600</item>
+        <item>3 S600</item>
+        <item>3 S1000</item>
+        <item>4 S1000</item>
+        <item>4 S600</item>
+        <item>6 S600</item>
+        <item>6 S1000</item>
+    </string-array>
+</resources>

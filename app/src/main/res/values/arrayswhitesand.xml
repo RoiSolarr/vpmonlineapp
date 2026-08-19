@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="whitesand">
+        <item>Choose an Option</item>
+        <item>Sack</item>
+        <item>Cubic</item>
+    </string-array>
+</resources>

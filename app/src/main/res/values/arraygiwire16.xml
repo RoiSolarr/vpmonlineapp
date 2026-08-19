@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="giwire16">
+        <item>Choose an Option</item>
+        <item>Roll</item>
+    </string-array>
+</resources>

@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E0F2E9"
+    tools:context=".FlatbarActivity">
+
+    <LinearLayout
+        android:id="@+id/headerLayout"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:orientation="horizontal"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:gravity="bottom"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:id="@+id/backflat"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_gravity="bottom"
+            android:src="@drawable/baseline_arrow_back_24"
+            android:contentDescription="Back"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless" />
+    </LinearLayout>
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="16dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toBottomOf="@+id/headerLayout"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="300dp"
+                android:contentDescription="Product Image"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_flat_bar" />
+
+            <TextView
+                android:id="@+id/productFlatBar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Flat Bar"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:layout_marginTop="15dp" />
+
+
+            <TextView
+                android:id="@+id/FlatBarPrice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="₱205.00 - ₱515.00"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:textColor="@color/light_green"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Size:"
+                android:textSize="19sp"
+                android:layout_marginTop="8dp" />
+
+            <Spinner
+                android:id="@+id/FlatBarSpinner"
+                android:layout_width="200dp"
+                android:layout_height="60dp"
+                android:entries="@array/flatbar"
+                android:prompt="@string/size_prompt" />
+
+            <TextView
+                android:id="@+id/statusTextFB"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Available on backorder"
+                android:textColor="@color/light_green"
+                android:textSize="14sp"
+                android:layout_marginTop="8dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Quantity:"
+                    android:layout_marginTop="14dp"
+                    android:textSize="19sp" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginStart="8dp">
+
+                    <Button
+                        android:id="@+id/decreaseFlatBar"
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:text="-"
+                        android:textSize="18sp"
+                        app:backgroundTint="@color/light_green"
+                        android:textColor="@android:color/white" />
+
+                    <EditText
+                        android:id="@+id/quantityFlatBar"
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:inputType="number"
+                        android:text="1"
+                        android:textSize="18sp"
+                        android:gravity="center"
+                        android:layout_marginStart="8dp"
+                        android:layout_marginEnd="8dp"/>
+
+                    <Button
+                        android:id="@+id/increaseFlatBar"
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:text="+"
+                        android:textSize="18sp"
+                        android:textColor="@color/white"
+                        app:backgroundTint="@color/light_green" />
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/addToCartFlatBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Add to Cart"
+                android:textColor="@android:color/white"
+                app:backgroundTint="#14532D"
+                app:cornerRadius="0dp"
+                android:layout_marginTop="8dp"
+                android:textSize="16sp" />
+
+            <Button
+                android:id="@+id/buyNowFlatBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Buy Now"
+                android:textColor="@color/white"
+                app:backgroundTint="@color/dark_green"
+                app:cornerRadius="0dp"
+                android:layout_marginTop="8dp"
+                android:textSize="16sp" />
+
+
+        </LinearLayout>
+    </ScrollView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

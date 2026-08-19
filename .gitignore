@@ -1,0 +1,24 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# API keys and secrets — never commit these.
+# Copy secrets.properties.example to secrets.properties and fill in your own values.
+secrets.properties
+
+# Firebase Android config — contains this project's API key.
+# Copy app/google-services.json.example to app/google-services.json and download
+# your own from the Firebase console (Project settings > Your apps).
+app/google-services.json

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="pvcblue">
+        <item>Choose an Option</item>
+        <item>1/2</item>
+        <item>3/4</item>
+        <item>1</item>
+        <item>1 1/4</item>
+        <item>1 1/2</item>
+    </string-array>
+</resources>
